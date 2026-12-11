@@ -13,14 +13,14 @@
 ## 📖 Table of Contents
 
 - [Introduction](#-introduction)
-- [Repository Architecture](#-repository-architecture)
+- [Repository Architecture](#repository-architecture)
 - [Resource Lifecycle](#-resource-lifecycle)
 - [Working Standards](#-working-standards)
 - [Standard Workflow](#-standard-workflow)
 - [Commit Convention](#-commit-convention)
 - [Branch & Pull Request Policy](#-branch--pull-request-policy)
 - [Security Standards](#-security-standards)
-- [Reuse & Maintenance Policy](#-reuse--maintenance-policy)
+- [Reuse & Maintenance Policy](#reuse--maintenance-policy)
 - [Resource Documentation Template](#-resource-documentation-template)
 - [Quality Principles](#-quality-principles)
 - [Automation Policy](#-automation-policy)
@@ -51,7 +51,7 @@ Rather than re-solving the same problem repeatedly, search for previously verifi
 
 ---
 
-## 🗂️ Repository Architecture
+## Repository Architecture
 
 ```text
 dev-vault/
@@ -382,7 +382,7 @@ Thumbs.db
 
 ---
 
-## ♻️ Reuse & Maintenance Policy
+## Reuse & Maintenance Policy
 
 ### Reuse Before Rebuild
 
