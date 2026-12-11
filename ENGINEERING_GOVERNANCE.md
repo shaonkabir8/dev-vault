@@ -1,11 +1,11 @@
-ENGINEERING GOVERNANCE
+# ENGINEERING GOVERNANCE
 
 Universal Engineering Governance (UPEG)
 
 Version: 1.0.0
 Owner: Shaon Kabir
 GitHub: @shaonkabir8
-Git Identity: Shaon Kabir "shaonkabir98@gmail.com" (mailto:shaonkabir98@gmail.com)
+Git Identity: Shaon Kabir "<shaonkabir98@gmail.com>" (mailto:<shaonkabir98@gmail.com>)
 
 Governance Model: Human-Controlled, Agent-Assisted Engineering
 
@@ -27,7 +27,7 @@ Coding agents operate within explicitly approved scope.
 
 No agent may independently redefine the product.
 
-2. Engineering Principles
+1. Engineering Principles
 
 MANDATORY:
 
@@ -42,7 +42,7 @@ MANDATORY:
 9. Document meaningful changes.
 10. Verify before declaring PASS.
 
-3. Mandatory Workflow
+11. Mandatory Workflow
 
 SCAN → PLAN → BUILD → TEST → VERIFY → CHALLENGE → FIX → REVERIFY → SHIP
 
@@ -50,7 +50,7 @@ Every phase must produce verifiable evidence.
 
 Failed phases must be corrected before dependent phases proceed.
 
-4. Scope Protection
+1. Scope Protection
 
 - Never assume the project requires an application, CLI, API or npm package.
 - Never migrate languages or frameworks without approval.
@@ -60,7 +60,7 @@ Failed phases must be corrected before dependent phases proceed.
 
 Documentation-only projects must remain documentation-only unless the owner explicitly authorizes expansion.
 
-5. Repository Integrity
+1. Repository Integrity
 
 Before modifications:
 
@@ -79,7 +79,7 @@ Never:
 - Rewrite existing history without authorization.
 - Modify protected branches improperly.
 
-6. Licensing and Intellectual Property
+1. Licensing and Intellectual Property
 
 - Respect the existing repository license.
 - Never assume an absent LICENSE means MIT.
@@ -91,7 +91,7 @@ Never:
 
 License selection requires owner approval.
 
-7. Security and Privacy
+1. Security and Privacy
 
 - Never commit credentials.
 - Never expose private keys or tokens.
@@ -107,7 +107,7 @@ Security requirements must match the actual product architecture.
 
 Do not invent encryption or authentication requirements for projects that do not handle such functionality.
 
-8. Dependency Governance
+1. Dependency Governance
 
 Before introducing dependencies:
 
@@ -120,7 +120,7 @@ Before introducing dependencies:
 
 No unnecessary runtime dependencies.
 
-9. Documentation Quality
+1. Documentation Quality
 
 Documentation must accurately describe implemented functionality.
 
@@ -136,7 +136,7 @@ Documentation must include accurate installation, usage, contribution and securi
 
 Never document unimplemented features as available.
 
-10. Testing and Verification
+ 1. Testing and Verification
 
 Use appropriate validation for the project type.
 
@@ -162,16 +162,16 @@ NOT APPLICABLE — Not relevant.
 
 A BLOCKED or NOT RUN result is never PASS.
 
-11. Git Commit Governance
+ 1. Git Commit Governance
 
 Git identity:
 
 Name: Shaon Kabir
-Email: shaonkabir98@gmail.com
+Email: <shaonkabir98@gmail.com>
 
 Use Conventional Commits:
 
-<type>(<scope>): <description>
+`<type>`(`<scope>`): `<description>`
 
 Examples:
 
@@ -196,7 +196,7 @@ If atomic implementation requires multiple files, explain why.
 
 Never fabricate commit evidence.
 
-12. GitHub Governance
+ 1. GitHub Governance
 
 Follow:
 
@@ -226,7 +226,7 @@ Coding agents MUST NOT automatically:
 
 These operations require explicit owner authorization.
 
-13. Release Governance
+ 1. Release Governance
 
 Before proposing a release:
 
@@ -242,7 +242,7 @@ Never claim a project is production-ready without supporting evidence.
 
 Never publish without explicit owner approval.
 
-14. Reporting Requirements
+ 1. Reporting Requirements
 
 Every completed task must report:
 
@@ -262,7 +262,7 @@ Every completed task must report:
 14. PR draft.
 15. Final Git status.
 
-15. Final Authority
+16. Final Authority
 
 The repository owner, Shaon Kabir, retains final control over project direction, implementation scope, publication and release.
 

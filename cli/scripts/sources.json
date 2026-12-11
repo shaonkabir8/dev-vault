@@ -1,0 +1,12 @@
+{
+  "note": "Allowlist of candidate sources. Each is verified at run time: skipped unless the GitHub API reports license MIT with a copyright notice. Candidates are NOT pre-verified. Edit freely.",
+  "sources": [
+    { "category": "shell", "repo": "dylanaraps/pure-bash-bible", "path": "README.md" },
+    { "category": "shell", "repo": "dylanaraps/pure-sh-bible", "path": "README.md" },
+    { "category": "shell", "repo": "trimstray/the-book-of-secret-knowledge", "path": "README.md" },
+    { "category": "git", "repo": "git-tips/tips", "path": "README.md" },
+    { "category": "javascript", "repo": "ryanmcdermott/clean-code-javascript", "path": "README.md" },
+    { "category": "javascript", "repo": "mbeaudru/modern-js-cheatsheet", "path": "README.md" },
+    { "category": "docker", "repo": "wsargent/docker-cheat-sheet", "path": "README.md" }
+  ]
+}

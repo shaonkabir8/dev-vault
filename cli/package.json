@@ -1,0 +1,35 @@
+{
+  "name": "dev-vault",
+  "version": "0.2.0",
+  "description": "Search a dev-vault library from the terminal and keep secrets and snippets in a local encrypted vault.",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "dev-vault": "bin/dev-vault.js"
+  },
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "snippets",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "collect": "node scripts/collect.js",
+    "prepack": "node scripts/bundle-snippets.js",
+    "postpack": "node scripts/bundle-snippets.js clean"
+  },
+  "author": "Shaon Kabir <shaonkabir98@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shaonkabir8/dev-vault.git",
+    "directory": "cli"
+  }
+}
