@@ -9,7 +9,7 @@ import { newState, seal, open, VaultError } from '../src/crypto.js';
 
 const BIN = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'bin', 'dev-vault.js');
 const PASS = 'correct horse battery';
-const SECRET = 'sk-live-TOPSECRET-1234567890';
+const SECRET = 'sk-test-DUMMY-PLACEHOLDER-DO-NOT-USE';
 let home;
 const vault = (args, { input = '', pass = PASS, h = home } = {}) =>
   spawnSync(process.execPath, [BIN, 'vault', ...args], {
