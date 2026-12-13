@@ -169,3 +169,9 @@ Recorded so they are not re-proposed without new evidence:
 - **A build step to generate the catalog** — hand-maintained with schema
   validation is simpler and reviewable in PRs at this size; revisit only if the
   catalog exceeds ~100 entries or drift becomes a real problem.
+
+<!-- dev-vault:vault-scope -->
+Scope: this repository holds resource records, snippets and validation tooling.
+Vault and crypto material is out of scope for the public resource library; any
+such path removed by the PR #12 remediation is recoverable from the timestamped
+backup directory written by bash_file.sh.
