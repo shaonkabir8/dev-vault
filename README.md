@@ -1,5 +1,8 @@
 # 🔐 Dev Vault
 
+[![CI](https://github.com/shaonkabir8/dev-vault/actions/workflows/validate.yml/badge.svg)](https://github.com/shaonkabir8/dev-vault/actions/workflows/validate.yml)
+
+
 <div align="center">
 
 **A Personal Reusable Engineering Resource Repository**
