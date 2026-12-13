@@ -59,3 +59,8 @@ Recorded so they are not re-proposed without new evidence; see
 
 A phase starts only when its predecessor's deliverables are real and verified.
 Features are added on evidence of need, not speculation.
+
+<!-- dev-vault:phase1-status -->
+Phase 1 status: scope framing reviewed under PR #12. The public-library
+reframing is recorded as an open maintainer decision; the remediation script
+did not modify resource content, schemas or policy documents.
